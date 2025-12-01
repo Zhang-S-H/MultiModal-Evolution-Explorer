@@ -1,0 +1,5 @@
+{
+  "name": "MultiModal Evolution Explorer",
+  "description": "An interactive educational platform explaining the shift from traditional to native multi-modal AI architectures, featuring model analysis (DETR, Flamingo, BLIP-2) and an AI tutor.",
+  "requestFramePermissions": []
+}
